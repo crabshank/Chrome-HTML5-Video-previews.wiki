@@ -6,7 +6,7 @@ N.B. due to issues with cross-origin access, the target video may not be accessi
 ```
   "content_scripts": [
     {
-	      "all_frames": true,
+       "all_frames": true,
 ...
 ```
 
