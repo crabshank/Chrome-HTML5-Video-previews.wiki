@@ -10,4 +10,4 @@ N.B. due to issues with cross-origin access, the target video may not be accessi
 ...
 ```
 
-in the manifest.json, can print an embed src (URL) in the console that you can use instead to access the video.
+in the manifest.json, can print an embed src (URL) or direct link to the video in the console that you can use instead to access the video.
