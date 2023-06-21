@@ -10,4 +10,4 @@ N.B.
 
 * Due to issues with cross-origin access, the target video may not be accessible in the page. So, the extension will allow you to open any iFrames that it could not access; opening these iFrames then working with the opened tabs will lead to better results.
 
-*  Due to issues with manifest v3, you should manually reload this extension in `chrome://extensions/` after starting Chrome.
+* Due to issues with manifest v3, you should manually reload this extension in `chrome://extensions/` after starting Chrome.
