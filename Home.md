@@ -6,7 +6,7 @@ N.B.
 
 * You can wheel over the button immediatelty to the left of `Clear` and the text saying `…Thumbnails every:…`, to change the interval at which thumbnails are captured.
 
-* This extension will attempt to convert all <embed> tags to <iframe> tags. Also, play your target video before pressing the browser action button.
+* This extension will attempt to convert all `<embed>` tags to `<iframe>` tags. Also, play your target video before pressing the browser action button.
 
 * Due to issues with cross-origin access, the target video may not be accessible in the page. So, the extension will allow you to open any iFrames that it could not access; opening these iFrames then working with the opened tabs will lead to better results.
 
