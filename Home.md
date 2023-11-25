@@ -13,5 +13,5 @@ N.B.
 * Due to issues with manifest v3, you should manually reload this extension in `chrome://extensions/` after starting Chrome.
 
 * For the `Scrub through thumbs when…` option, when moving the mouse over the video to scrub, click events cannot be captures whilst the cursor is over the native HTML5 video controls. The following CSS, if injected into a webpage will place a border at the top of that region: ```video::-webkit-media-controls{
-   --gradient-steps: hsl(0deg 0% 0%) 0%, hsl(0deg 0% 0% / 0%) 0.4%,   hsl(0deg 0% 100% / 0%) 100%;
+   --gradient-steps: hsl(0deg 0% 0%) 0%, hsl(0deg 0% 0% / 0%) 0.4%, hsl(0deg 0% 100% / 0%) 100%;
 }```
