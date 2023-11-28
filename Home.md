@@ -11,7 +11,3 @@ N.B.
 * Due to issues with cross-origin access, the target video may not be accessible in the page. So, the extension will allow you to open any iFrames that it could not access; opening these iFrames then working with the opened tabs will lead to better results.
 
 * Due to issues with manifest v3, you should manually reload this extension in `chrome://extensions/` after starting Chrome.
-
-* For the `Scrub through thumbs when…` option, when moving the mouse over the video to scrub, click events cannot be captures whilst the cursor is over the native HTML5 video controls. The following CSS, if injected into a webpage will place a border at the top of that region: ```video::-webkit-media-controls{
-   --gradient-steps: hsl(0deg 0% 0%) 0%, hsl(0deg 0% 0% / 0%) 0.4%, hsl(0deg 0% 100% / 0%) 100%;
-}```
