@@ -4,7 +4,7 @@ Put all these files into one folder, enable Developer Mode in Chrome, click 'Loa
 
 N.B.
 
-* You can wheel over the button immediatelty to the left of `Clear` and the text saying `…Thumbnails every:…`, to change the interval at which thumbnails are captured.
+* You can wheel over the button immediatelty to the left of `Clear` and the text saying `…Thumbnails every:…`, to change the interval at which thumbnails are captured. You can also wheel over the cyan scrub bar (visible when video is relocated and in one column mode), and the video itself in some instances, to jump backwards and forwards in the video.
 
 * This extension will attempt to convert all `<embed>` tags to `<iframe>` tags. Also, play your target video before pressing the browser action button.
 
