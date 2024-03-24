@@ -1,4 +1,4 @@
-To use, click the icon, then click "Scan for video" and select the video you wish to create thumbs for. Then, after pressing "Generate thumbs", the video will scrub through and take a screenshot at the interval you specify.
+To use, click the icon, then select the video you wish to create thumbs for (or, click "Scan for video" first). Then, after pressing "Generate thumbs", the video will scrub through and take a screenshot at the interval you specify.
 
 Put all these files into one folder, enable Developer Mode in Chrome, click 'Load Unpacked' and navigate to the folder.
 
